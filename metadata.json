@@ -1,0 +1,6 @@
+{
+  "name": "CallTrack",
+  "description": "Organize and understand your Android call history with clear insights, smart analytics, and privacy-first controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
